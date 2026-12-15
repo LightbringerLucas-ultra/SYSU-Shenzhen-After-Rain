@@ -1,6 +1,6 @@
 # 相山初霁 · After Rain
 
-**中山大学深圳校区**　｜　Blender 5.3 · Cycles　｜　32 秒 · 24 fps · 9∶16
+**中山大学深圳校区**　｜　Blender 5.3 · Cycles　｜　铜像版 37.5 秒 · 无铜像版 32 秒 · 9∶16
 
 雨停了。一滴水从蓝釉瓦当落下，图书馆在水面上晃了一下。沿着回廊走进阅览室，再从天窗升到屋顶上方，等山脚的灯一盏盏亮起来。
 
@@ -10,7 +10,15 @@
   <img src="preview/0755.jpg" width="32%" alt="暮色里的校区建筑和窗灯">
 </p>
 
-## 观看与下载
+## 铜像版 · v1.1.0
+
+「嗨GPT，我想回中大了。能带我逛一逛深圳校区吗」
+
+[下载铜像版 MP4](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.1.0/After-Rain-v1.1.0.mp4)　·　[发行说明与 SHA-256 校验文件](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/tag/v1.1.0)
+
+从聊天窗口里的红心出发，穿过百步梯，来到图书馆前的铜像。全片 37.5 秒，1080 × 1920。配乐选段出自《Wake Me Up × After Hours（登神长阶）》，拖鞋pd、La Mer、Vexthyr。
+
+## 无铜像版与 Blender 工程 · v1.0.0
 
 [下载 1080p 成片](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.0.0/After-Rain-v1.0.0.mp4)　·　[发行页与 Blender 工程](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/tag/v1.0.0)
 
@@ -21,7 +29,7 @@
 | `After-Rain-v1.0.0.mp4` | 1080 × 1920，H.264 视频与 AAC 立体声，可直接播放 |
 | `After-Rain-v1.0.0-Blender.zip` | 可编辑的三维场景、剪辑、配乐分轨、封面、镜头索引及 1440 × 2560 无字 10-bit 母版 |
 
-## 打开工程
+## 打开无铜像版工程
 
 在发行页的 **Assets** 中下载文件名以 `-Blender.zip` 结尾的附件。GitHub 自动生成的 Source code 压缩包仅含仓库内的文档、预览图和工具。
 
@@ -33,4 +41,4 @@
 
 ---
 
-**After Rain** is a 32-second animated portrait of the Shenzhen Campus of Sun Yat-sen University, created in Blender. The release includes the film, editable scenes, sound stems and a text-free master.
+**After Rain** is an animated portrait of the Shenzhen Campus of Sun Yat-sen University. The 37.5-second statue edition (v1.1.0) opens with a chat sequence. The original 32-second edition (v1.0.0) includes the editable Blender project, sound stems and a text-free master.
