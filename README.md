@@ -1,6 +1,16 @@
 # 中山大学深圳校区3D建模
 
-**院楼篇 · v1.2.0**　｜　Blender 5.3 · Cycles　｜　17 所学院 · 4 个场景
+**整合工程 · v1.3.0**　｜　Blender 5.3 · Cycles　｜　6 个三维场景 · 3 条剪辑时间线 · 6 款封面
+
+打开同一个 Blender 文件，就能从相山广场的孙中山铜像切换到校园全景，再进入 17 所学院的四组院楼场景。
+
+**[下载 Blender 整合工程 · 1.46 GB](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.3.0/SYSU-Shenzhen-3D-v1.3.0-Blender.zip)**　·　[场景索引与使用说明](docs/v1.3.0/)　·　[发行页](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/tag/v1.3.0)　·　[校验文件](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.3.0/SHA256SUMS-v1.3.0.txt)
+
+完整解压后打开 `中山大学深圳校区3D建模.blend`。默认停在铜像正面的第 344 帧。从顶栏的场景菜单选择 01–06 查看模型，选择 07–09 重剪影片，选择 10–15 编辑封面。各园区按独立场景组织，剪辑使用预渲染素材。
+
+[校园篇 · 37.5 秒](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.1.0/After-Rain-v1.1.0.mp4)　·　[院楼篇 · 45.75 秒](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.2.0/SYSU-Shenzhen-3D-v1.2.0-Schools.mp4)　·　[校园与院楼 · 83.25 秒](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.2.0/SYSU-Shenzhen-3D-v1.2.0-Extended.mp4)
+
+## 院楼篇 · v1.2.0
 
 从文学园的红砖窗列出发，沿工学园的跑道拐进架空层，穿过理学园的连桥，最后在医学园湖边等日落。
 
@@ -53,4 +63,4 @@
 
 ---
 
-**Sun Yat-sen University Shenzhen Campus in 3D** · [Watch the 17-school tour](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.2.0/SYSU-Shenzhen-3D-v1.2.0-Schools.mp4), [watch the extended film](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.2.0/SYSU-Shenzhen-3D-v1.2.0-Extended.mp4) or [download the Blender project](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.2.0/SYSU-Shenzhen-3D-v1.2.0-Blender.zip).
+**Sun Yat-sen University Shenzhen Campus in 3D** · [Watch the 17-school tour](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.2.0/SYSU-Shenzhen-3D-v1.2.0-Schools.mp4), [watch the extended film](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.2.0/SYSU-Shenzhen-3D-v1.2.0-Extended.mp4) or [download the combined Blender project](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.3.0/SYSU-Shenzhen-3D-v1.3.0-Blender.zip).
