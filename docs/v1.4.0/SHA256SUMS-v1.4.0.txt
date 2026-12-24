@@ -1,7 +1,7 @@
-033b4b9bc57843ca5653f2792b6749325bbc03c12b9cabe647fd594d1809a8f5  SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4
-2432fc3fec654d8eedcaff48e0d393e7bc89f60e185db4005876af643bb789d8  SYSU-Shenzhen-3D-v1.4.0-Blender-Part1-Campus.zip
-2939fdf4b381831c0952aad2f6a4ca66525d3ff97843d69dc4aa0d1e06c628a7  SYSU-Shenzhen-3D-v1.4.0-Blender-Part2-Schools01-12.zip
-c0e7d0d7337cc3693e6f94888c78564afc1b1272178d48ac1901f89c3cc6f32d  SYSU-Shenzhen-3D-v1.4.0-Blender-Part3-Schools13-18.zip
+3473a06047cedb12fcb3f5d7e20fb00e80a2d3e925305f9d638109b6c8d13741  SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4
+76f1f1fa59144269ab060604d255fb89c5aae1b6841c5197063c5154c3c2b3e7  SYSU-Shenzhen-3D-v1.4.0-Blender-Part1-Campus.zip
+d120ec47706bc7e730bee0ed27f62498776c46c4569807def3844ce48f5d24e6  SYSU-Shenzhen-3D-v1.4.0-Blender-Part2-Schools01-12.zip
+6584b4ac1fe3e30f678efcfb5ed8dec8e5d14b078d3dd8d36f8dd61d75a4e47d  SYSU-Shenzhen-3D-v1.4.0-Blender-Part3-Schools13-18.zip
 2d58302d35e39073d32150c276c8a6bdcdd1db954fa0ec7acecd0afb22c1cb94  SYSU-Shenzhen-3D-v1.4.0-Cover-3x4.jpg
 80d7f38ddd13fb60466d78ad15fa574705879fa1beb80b93db7fcac95277e879  SYSU-Shenzhen-3D-v1.4.0-Cover-4x3.jpg
 e9ee9ff9940a519b9c57255823581fea7b76cd197253c8edfc906b03afeb17f6  SYSU-Shenzhen-3D-v1.4.0-Cover-16x9.jpg

@@ -10,24 +10,24 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| [SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4) | 完整成片：DeepSeek 片头、校园段、18 所学院和暮色片尾。1080 × 1920，48 fps 封装，H.264 + AAC，93.04 秒（424 MB）。 |
+| [SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4) | 完整成片：DeepSeek 片头、校园段、18 所学院和暮色片尾。1080 × 1920，H.264 + AAC，93.04 秒（424 MB）。可变帧率，前 12 秒为 48 fps，之后为 24 fps。 |
 | [Cover 3:4](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Cover-3x4.jpg) · [Cover 4:3](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Cover-4x3.jpg) · [Cover 16:9](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Cover-16x9.jpg) | 不带描边和底框的“中山大学深圳校区”封面，分别适合小红书/抖音/视频号、B站首页/抖音横封面、B站个人空间。 |
 
 ### Blender 工程（三个独立 ZIP）
 
-每个 ZIP 都是独立的标准压缩包，顶层目录都是 `中山大学深圳校区3D建模_v1.4.0`。只下载其中一包也能独立打开该包场景（已带共用 `Textures` 和 `Fonts`）；下载多包时解压到同一个文件夹合并即可。
+每个 ZIP 都是独立的标准压缩包，顶层目录都是 `中山大学深圳校区3D建模_v1.4.0`。只下载其中一包也能独立打开该包场景（每包都带共用的 `Textures`、`Fonts` 和三张无字封面底图）；下载多包时解压到同一个文件夹合并即可。
 
 | 分包 | 大小 | 内容 |
 | --- | ---: | --- |
-| [校园与封面工程（Part 1）](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part1-Campus.zip) | 1.01 GB | 百步梯、图书馆俯瞰、全景、日落与灯火 4 个校园镜头，封面场景，以及共用贴图、字体和三张无字封面底图。 |
-| [院楼 01–12 工程（Part 2）](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part2-Schools01-12.zip) | 1.37 GB | 岭南、管理、理、电子与通信、网安、先进能源、智能工程、集成电路、先进制造、柔性电子、航空航天，共 11 个场景（含共用贴图字体）。 |
-| [院楼 13–18 工程（Part 3）](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part3-Schools13-18.zip) | 1.03 GB | 生医工、农生、生态、药学、中山医、生安 6 个院楼场景（含共用贴图字体）。 |
+| [校园与封面工程（Part 1）](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part1-Campus.zip) | 1.01 GB | 百步梯、图书馆俯瞰、全景、日落与灯火 4 个校园场景，以及封面场景。 |
+| [院楼 01–12 工程（Part 2）](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part2-Schools01-12.zip) | 1.37 GB | 岭南、管理、理、电子与通信、网安、先进能源、智能工程、集成电路、先进制造、柔性电子、航空航天，共 11 个场景。 |
+| [院楼 13–18 工程（Part 3）](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part3-Schools13-18.zip) | 1.03 GB | 生医工、农生、生态、药学、中山医、生安，共 6 个场景。 |
 
-**请下载带 `Blender` 字样的 ZIP。** GitHub 自动生成的 `Source code (zip/tar.gz)` 只包含仓库里的文档和预览图，不含三维模型。完整解压方法和全部说明见包内 `使用说明.md` 与 [仓库内副本](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/blob/v1.4.0/docs/v1.4.0/使用说明.md)。
+**请下载带 `Blender` 字样的 ZIP。** GitHub 自动生成的 `Source code (zip/tar.gz)` 只包含仓库里的文档和预览图，不含三维模型。完整解压方法和全部说明见包内 `使用说明.md` 与 [仓库内副本](使用说明.md)。
 
 ## 时间码与场景对照
 
-成片共 23 个章节，帧率封装为 48 fps，三维场景均为 24 fps。下表中的三维帧号就是各 `.blend` 内保存的帧段（含首尾两帧）。
+成片共 23 个章节，三维场景均为 24 fps。下表中的三维帧号就是各 `.blend` 内保存的帧段（含首尾两帧）。
 
 | 成片段落 | 时间 | 对应三维工程 |
 | --- | ---: | --- |
@@ -36,7 +36,7 @@
 | 相山广场与图书馆 | 00:23.75–00:33.75 | 图书馆俯瞰镜头见 `校园_09_图书馆俯瞰.blend`（513–552 帧，32.08–33.75 秒）；铜像与广场沿用 v1.3.0 场景 `01` |
 | 深圳校区全景 | 00:33.75–00:35.75 | `校园_09B_全景.blend`（553–600 帧） |
 | 各学院镜头 | 00:35.75–01:26.04 | `院楼_01_*.blend` 至 `院楼_18_*.blend`（共 17 个室外镜头，编号与出场顺序一致；08 材料学院为室内镜头，见下） |
-| 暮色片尾 | 01:26.04–01:33.04 | `校园_10-11_日落与灯火.blend`（601–768 帧，合并日落 60 与灯火 65） |
+| 暮色片尾 | 01:26.04–01:33.04 | `校园_10-11_日落与灯火.blend`（601–768 帧，日落与灯火两镜） |
 
 ### 18 所学院逐院索引
 
@@ -49,7 +49,7 @@
 | 05 | 网络空间安全学院 | 工学园 2 栋 | 00:48.54–00:50.79 | 308–361 | `院楼_05_网络空间安全学院.blend` |
 | 06 | 先进能源学院 | 工学园 1 栋 | 00:50.79–00:54.21 | 362–443 | `院楼_06_先进能源学院.blend` |
 | 07 | 智能工程学院 | 工学园 1 栋 | 00:54.21–00:56.50 | 444–498 | `院楼_07_智能工程学院.blend` |
-| 08 | 材料学院（室内镜头） | 工学园 1 栋架空层 | 56.50–58.75 | 390–443（见下方说明） | 见 v1.3.0 场景 `04 工学园` |
+| 08 | 材料学院（室内镜头） | 工学园 1 栋架空层 | 00:56.50–00:58.75 | 390–443（见下方说明） | 见 v1.3.0 场景 `04 工学园` |
 | 09 | 集成电路学院 | 理学园东侧 | 00:58.75–01:01.04 | 553–607 | `院楼_09_集成电路学院.blend` |
 | 10 | 先进制造学院 | 理学园东侧 | 01:01.04–01:03.29 | 608–661 | `院楼_10_先进制造学院.blend` |
 | 11 | 柔性电子学院 | 理学园 | 01:03.29–01:06.71 | 662–743 | `院楼_11_柔性电子学院.blend` |
@@ -57,7 +57,7 @@
 | 13 | 生物医学工程学院 | 医学园 2 栋 | 01:09.00–01:12.42 | 799–880 | `院楼_13_生物医学工程学院.blend` |
 | 14 | 农业与生物技术学院 | 医学园 2 栋 | 01:12.42–01:14.67 | 881–934 | `院楼_14_农业与生物技术学院.blend` |
 | 15 | 生态学院 | 医学园 2 栋 | 01:14.67–01:18.08 | 935–1016 | `院楼_15_生态学院.blend` |
-| 16 | 药学院 | 医学园 1 栋东侧 | 01:18.08–01:20.37 | 1017–1071 | `院楼_16_药学院.blend` |
+| 16 | 药学院 | 医学园 1 栋东侧 | 01:18.08–01:20.38 | 1017–1071 | `院楼_16_药学院.blend` |
 | 17 | 中山医学院 | 医学园 1 栋南侧 | 01:20.38–01:22.67 | 1072–1126 | `院楼_17_中山医学院.blend` |
 | 18 | 生物安全学院 | 医学园 1 栋西侧 | 01:22.67–01:26.04 | 1127–1207 | `院楼_18_生物安全学院.blend` |
 
@@ -84,6 +84,14 @@
 - 22 个公开场景由工作工程只读生成：剔除无关场景、声音、旧文本块与未引用数据，贴图去重后统一放到 `Textures/` 并用 `//../Textures/...` 相对路径引用，字体用 `//../Fonts/...`。
 - 二进制层面逐文件清除保存路径和旧字段残留中的个人目录字符串，再做字面量终检（22/22 通过）；随后用 Blender 重新打开，核对对象、网格、材质、图片数量与顶点总数和清理前生成报告完全一致（22/22 通过）。随后以 seekable zstd（level 17）重新压缩，逐个校验解压后的 SHA-256 与压缩前字节完全一致（22/22 通过）。
 - 用 GPU 在同一组渲染参数下分别渲染**原始模型**和**公开版场景**：21 个非封面场景各对比 1 张代表帧，合并后的日落与灯火场景加渲日落段第 632 帧，共 22 组对比，逐像素平均绝对误差介于 0.014–0.079/255（噪点量化级差异）。封面场景另按同参数试渲对比，平均误差 0.00016/255（上述所选代表帧中占位图均占比极小或不在画面内；成片其它时刻占位图位置的差异见上文说明）。
-- 三个 ZIP 写入后通过 CRC 完整性自检；并合并解压到另一目录，用 Blender 5.3 重新打开全部 22 个场景，确认帧段、当前帧、相机和全部外部贴图/字体路径有效（见仓库构建记录，解压校验脚本 `verify_extracted.py`）。
+- 三个 ZIP 写入后通过 CRC 完整性自检；并合并解压到另一目录，用 Blender 5.3 重新打开全部 22 个场景，确认帧段、当前帧、相机和全部外部贴图/字体路径有效。
+- 2026-12-25 复核：三个 ZIP 分别解压到互不相干的目录，只用包内文件打开各自的场景，贴图和字体均无缺失。
 
-解压后的单个文件可对照 [SHA256.txt](SHA256.txt) 校验（每包内也放了一份），下载包可对照 [SHA256SUMS-v1.4.0.txt](SHA256SUMS-v1.4.0.txt)。
+## 校验
+
+- 下载的附件对照 [SHA256SUMS-v1.4.0.txt](SHA256SUMS-v1.4.0.txt)，在下载目录运行 `sha256sum -c --ignore-missing SHA256SUMS-v1.4.0.txt`。
+- 解压后的文件对照包内的 `SHA256-Part1.txt`、`SHA256-Part2.txt` 或 `SHA256-Part3.txt`，每份只列本包的文件。三包合并后的完整清单见 [SHA256.txt](SHA256.txt)。
+
+## 更正记录
+
+2026-12-25 更换了成片、三个 ZIP 和校验文件，下载链接不变。校验清单原为 Windows 换行，在 Linux、macOS 和 Git Bash 中会校验失败，现已改正并按包拆分。成片只改了标题信息，音画数据不变。22 个 `.blend`、贴图和字体与首次发布时完全相同，已经下载的工程可以继续使用。

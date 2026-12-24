@@ -1,0 +1,2 @@
+# 校验清单固定用 LF，避免在 Windows 上检出后变成 CRLF
+docs/**/SHA256*.txt text eol=lf

@@ -2,7 +2,7 @@
 
 ## v1.4.0 · DeepSeek 片头版与逐院重修
 
-**[观看与下载新版成片 · 93.04 秒](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4)**　｜　DeepSeek 片头 · 卫星核对重修外景 · 17 个室外院楼逐院镜头
+**[观看与下载新版成片 · 93.04 秒](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4)**　｜　DeepSeek 片头 · 18 所学院 · 院楼与校园外景全部重修
 
 <p align="center">
   <img src="preview/v140-cover.jpg" alt="中山大学深圳校区暮色封面：图书馆与百步梯">
@@ -16,17 +16,17 @@
 
 | 下载 | 内容与大小 |
 | --- | --- |
-| [新版成片 MP4](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4) | 93.04 秒，1080 × 1920。DeepSeek 片头 + 校园 + 18 所学院（15 个外景镜头本轮重修）+ 暮色片尾，含 23 个章节标记。 |
-| [校园与封面工程 · Part 1](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part1-Campus.zip) | 1.01 GB，4 个校园镜头、封面场景、共用贴图字体与无字封面底图。 |
-| [院楼 01–12 工程 · Part 2](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part2-Schools01-12.zip) | 1.37 GB，11 个院楼场景，含共用贴图字体。 |
-| [院楼 13–18 工程 · Part 3](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part3-Schools13-18.zip) | 1.03 GB，6 个院楼场景，含共用贴图字体。 |
+| [新版成片 MP4](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4) | 93.04 秒，1080 × 1920。DeepSeek 片头、校园、18 所学院和暮色片尾，含 23 个章节标记。与 v1.3.0 相比新增岭南学院，17 个院楼外景和 5 个校园外景镜头全部重修。 |
+| [校园与封面工程 · Part 1](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part1-Campus.zip) | 1.01 GB，4 个校园场景（日落与灯火两镜合在一个文件）和封面场景。 |
+| [院楼 01–12 工程 · Part 2](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part2-Schools01-12.zip) | 1.37 GB，11 个院楼场景。 |
+| [院楼 13–18 工程 · Part 3](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Blender-Part3-Schools13-18.zip) | 1.03 GB，6 个院楼场景。 |
 | 封面 JPG | [3:4](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Cover-3x4.jpg) · [4:3](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Cover-4x3.jpg) · [16:9](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-Cover-16x9.jpg) |
 
-三个 Blender 分包都是独立 ZIP，可单下也可解压到同一目录合并。建议用 **Blender 5.3.0** 打开 `场景/` 下的 `.blend`；`08 材料学院` 为沿用旧版的室内镜头，其模型在 v1.3.0 场景 `04 工学园`。少数院徽与校训石题记用占位图代替，成片调色和字幕在后期完成。详见 [v1.4.0 场景索引与说明](docs/v1.4.0/) 和 [Release v1.4.0](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/tag/v1.4.0)，校验文件 [SHA256SUMS-v1.4.0.txt](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SHA256SUMS-v1.4.0.txt)。
+三个 Blender 分包都是独立 ZIP，各带共用贴图、字体和无字封面底图，可单独下载，也可解压到同一目录合并。建议用 **Blender 5.3.0** 打开 `场景/` 下的 `.blend`；`08 材料学院` 为沿用旧版的室内镜头，其模型在 v1.3.0 场景 `04 工学园`。少数院徽与校训石题记用占位图代替，成片调色和字幕在后期完成。详见 [v1.4.0 场景索引与说明](docs/v1.4.0/) 和 [Release v1.4.0](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/tag/v1.4.0)，校验文件 [SHA256SUMS-v1.4.0.txt](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SHA256SUMS-v1.4.0.txt)。
 
 ## 整合工程 · v1.3.0
 
-**整合工程 · v1.3.0**　｜　Blender 5.3 · Cycles　｜　6 个三维场景 · 3 条剪辑时间线 · 6 款封面
+Blender 5.3 · Cycles　｜　6 个三维场景 · 3 条剪辑时间线 · 6 款封面
 
 打开同一个 Blender 文件，就能从相山广场的孙中山铜像切换到校园全景，再进入 17 所学院的四组院楼场景。
 
