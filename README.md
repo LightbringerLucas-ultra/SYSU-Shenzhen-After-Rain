@@ -1,5 +1,19 @@
 # 中山大学深圳校区3D建模
 
+## v1.4.1 · Blender 外景模型
+
+**[下载修订模型](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/tag/v1.4.1)**　｜　[21 个场景与航拍参考](docs/v1.4.1/)　｜　[建模脚本](blender/v1.4.1/)　｜　[观看原版成片](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4)
+
+对照中山大学[《相山之上》](https://www.bilibili.com/video/BV1FV4y1m7ZZ/)等 4 段 B 站航拍和校园历史影像，修订了图书馆顶冠、东教塔旁附楼、工学园连楼、理学园坡屋面和医学园讲学厅天窗。 本次只更新模型，成片和下方预览图沿用 v1.4.0。
+
+| Blender 工程 | 大小 | 文件内容 |
+| --- | ---: | --- |
+| [Part 1 · 校园](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.1/SYSU-Shenzhen-3D-v1.4.1-Blender-Part1-Campus.zip) | 887 MB | 百步梯、图书馆俯瞰、全景、日落与灯火，共 4 个文件 |
+| [Part 2 · 院楼 01–12](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.1/SYSU-Shenzhen-3D-v1.4.1-Blender-Part2-Schools01-12.zip) | 1.44 GB | 文学园、东区教学楼、工学园和理学园，共 11 个外景文件 |
+| [Part 3 · 院楼 13–18](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.1/SYSU-Shenzhen-3D-v1.4.1-Blender-Part3-Schools13-18.zip) | 1.03 GB | 医学园一至三栋、讲学厅和临湖门厅，共 6 个文件 |
+
+每包均可独立解压，用 **Blender 5.3.0** 打开 `场景/` 中的文件。08 材料学院沿用 [v1.3.0 工学园架空层](docs/v1.3.0/)。[附件校验清单](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.1/SHA256SUMS-v1.4.1.txt)
+
 ## v1.4.0 · DeepSeek 片头版与逐院重修
 
 **[观看与下载新版成片 · 93.04 秒](https://github.com/LightbringerLucas-ultra/SYSU-Shenzhen-After-Rain/releases/download/v1.4.0/SYSU-Shenzhen-3D-v1.4.0-DeepSeek.mp4)**　｜　DeepSeek 片头 · 18 所学院 · 院楼与校园外景全部重修

@@ -1,0 +1,3 @@
+977577b180bffdfdc7d397c55c0a806f7d8515ee5a1f6ebd4bc6c1742ad1041e  SYSU-Shenzhen-3D-v1.4.1-Blender-Part1-Campus.zip
+21fb74065d9346cd1607d2fd354a8e1376c0723e036329dd4e2d96593ede4ed5  SYSU-Shenzhen-3D-v1.4.1-Blender-Part2-Schools01-12.zip
+1adc73bcd24defd9440df9420064e9480892054071a8ed01129b97e6ee8e5c18  SYSU-Shenzhen-3D-v1.4.1-Blender-Part3-Schools13-18.zip
