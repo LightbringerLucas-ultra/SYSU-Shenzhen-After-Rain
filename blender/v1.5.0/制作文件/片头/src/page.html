@@ -1,0 +1,105 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>dsh</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#141316}
+body{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;color:#fbfafd;position:relative;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;font-kerning:normal}
+canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#stage{position:absolute;inset:0;overflow:hidden;perspective:1500px;perspective-origin:540px 960px}
+#world{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d;transform-origin:0 0}
+#world>*{position:absolute}
+.abs{position:absolute}
+.nw{white-space:nowrap}
+svg{display:block;overflow:visible}
+/* title */
+#title{left:309px;top:680px;width:470px;height:100px;font-size:74px;line-height:100px;transform-style:preserve-3d}
+#title span{position:absolute;top:0;width:74px;text-align:center;transform-origin:50% 80%}
+#pill{left:764px;top:684px;height:55px;width:142px;border-radius:28px;background:#363f5a;color:#edf2f9;font-size:33px;line-height:53px;text-align:center}
+/* chips */
+.chip{height:76px;border-radius:20px;font-size:35px;line-height:74px;color:#efeef1}
+.chip .ic{position:absolute;top:18px;left:16px}
+.chip .tx{position:absolute;left:70px;top:0;white-space:nowrap}
+.chip .cv{position:absolute;top:32px}
+/* composer */
+#composer{left:60px;top:930px;width:960px;height:320px}
+#plate{left:0;top:0;width:960px;height:320px;border-radius:68px;background:#2c2b2e}
+.edge{border-radius:68px;background:#201f22}
+#ph{left:46px;top:36px;font-size:39px;line-height:60px;color:#7f8085;white-space:nowrap}
+#caret{width:4px;height:54px;border-radius:2px;background:#6f8dff}
+#plus{left:20px;top:218px;width:82px;height:82px;border-radius:50%;background:#333437}
+#shield{left:128px;top:240px}
+#perm{left:174px;top:226px;font-size:31px;line-height:62px;color:#cccdd0;white-space:nowrap}
+#btn{right:120px;top:225px;height:66px;width:510px;font-size:31px;line-height:64px;color:#c9c9cc}
+#btnbg{right:0;top:0;height:66px;border-radius:18px;background:#3a393d}
+#btn .r{position:absolute;right:0;top:0;height:66px;white-space:nowrap}
+.tag{background:#2d3957;color:#85a5f0;font-weight:600;border-radius:999px;text-align:center}
+#send{left:856px;top:216px;width:86px;height:86px;border-radius:50%;background:#4e5c81}
+#send svg{position:absolute;left:18px;top:18px}
+/* typed text */
+#typed{left:46px;top:30px;font-size:47px;line-height:70px;color:#fff;white-space:nowrap}
+#typed i,#bubble i{font-style:normal;display:inline-block;transform-origin:50% 70%;white-space:pre}
+/* popovers */
+.pop{background:linear-gradient(180deg,#2c2b30,#28272c 34%,#28272c 70%,#2d2c31);border-radius:38px;border:2px solid #3b3a40;box-shadow:0 60px 130px rgba(0,0,0,.55),0 14px 36px rgba(0,0,0,.4);transform-style:preserve-3d}
+.hl{position:absolute;left:10px;right:10px;border-radius:24px;background:#3b3a40}
+.row{position:absolute;left:0;right:0;font-size:37px;line-height:92px;height:92px;color:#f1f0f3;white-space:nowrap;transform-origin:30px 50%}
+.row .l{position:absolute;left:30px}
+.row .v{position:absolute;right:78px;color:#97979d}
+.row .c{position:absolute;right:32px;top:32px}
+.head{position:absolute;left:30px;font-size:32px;line-height:50px;color:#a4a6ad;white-space:nowrap}
+.item .t{position:absolute;left:32px;top:24px;font-size:36px;line-height:52px;color:#f3f2f5}
+.item .d{position:absolute;left:32px;top:80px;font-size:31px;line-height:44px;color:#8b8b92;white-space:nowrap}
+.item{position:absolute;left:0;right:0;height:177px;transform-origin:32px 50%}
+#cursor{width:70px;height:92px;transform-origin:20px 6px;filter:drop-shadow(0 14px 12px rgba(0,0,0,.55))}
+/* chat */
+#chat{position:absolute;inset:0}
+#bubble{position:absolute;left:0;top:0;transform-origin:0 0;white-space:nowrap;font-size:43px;line-height:62px;color:#f7f8fc}
+#bubbg{position:absolute;left:-40px;top:-26px;border-radius:44px;background:#33384a}
+#who{position:absolute;left:142px;top:352px;font-size:35px;line-height:50px;color:#c6c9d2}
+#ans{position:absolute;left:66px;top:424px;font-size:66px;line-height:88px;white-space:nowrap}
+#ans span{display:inline-block;transform-origin:0 70%}
+
+#title{color:#fff5df;text-shadow:0 0 24px #ffc68033}
+#pill{background:linear-gradient(160deg,#b9243a,#771a35);color:#ffedc5;box-shadow:0 0 0 1.3px #ffdc9e87 inset,0 8px 28px #23092070}
+#plate{box-shadow:0 0 0 1.65px #a0caf343 inset,0 0 35px #96caf014 inset}
+#caret{background:#f6d394}
+#ph{color:#a7b8ce}
+#plus{background:#ffffff13}
+.pop{background:linear-gradient(158deg,#243754fa,#1b2b43 43%,#111f35 100%);border-color:#6386a65a;box-shadow:0 48px 100px #01091b90,0 0 17px #85b8e32a inset}
+#bubbg{background:linear-gradient(150deg,#203e5d,#122b45);box-shadow:0 1px 0 1px #82b2d956 inset,0 14px 36px #020e205c}
+#bubtx{color:#fff7e6}
+#who{color:#cae6f9}
+#ans{text-shadow:0 0 18px #fff5dd56}
+#ans span:last-child{color:#ffe2a8!important}
+#typed i[data-n='13'],#typed i[data-n='25'],#typed i[data-n='26']{color:#ffdd97!important;text-shadow:0 0 18px #ffb95740}
+</style>
+<body>
+<canvas id="back" width="2160" height="3840"></canvas>
+<div id="stage"><div id="world">
+ <div id="title"></div><div id="pill">圣诞版</div>
+ <div class="chip" id="chip1" style="left:76px;top:830px;width:300px"><svg class="ic" width="41" height="38" viewBox="0 0 22 20"><path d="M2 16.6V3.6C2 2.7 2.7 2 3.6 2H7.6L10 4.7H17.2C18.1 4.7 18.8 5.4 18.8 6.3V8.4" fill="none" stroke="#efeef1" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/><path d="M4.9 8.4H20.2L18.3 17.2C18.2 17.8 17.7 18.1 17.1 18.1H3.1C2.4 18.1 1.9 17.4 2.1 16.8L4.2 9C4.3 8.6 4.5 8.4 4.9 8.4Z" fill="#3c3b3f" stroke="#efeef1" stroke-width="1.55" stroke-linejoin="round"/></svg><span class="tx">默认工作区</span><svg class="cv" style="left:260px" width="24" height="13" viewBox="0 0 24 13"><path d="M2 2L12 11L22 2" fill="none" stroke="#77767b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="chip" id="chip2" style="left:404px;top:830px;width:270px"><div class="abs" id="chip2bg" style="inset:0;border-radius:20px;background:#2f2e33"></div><svg class="ic" id="ring" style="left:18px;top:19px;transform-origin:50% 54%" width="38" height="38" viewBox="0 0 20 20" fill="none" stroke="#efeef1" stroke-width="1.6" stroke-linecap="round"><circle cx="10" cy="3.5" r="2.3"/><circle cx="3.9" cy="15" r="2.3"/><circle cx="16.1" cy="15" r="2.3"/><path d="M5.8 4.6A8 8 0 0 0 2.2 10.6M14.2 4.6A8 8 0 0 1 17.8 10.2M7.6 17.7A8 8 0 0 0 12.4 17.7"/></svg><span class="tx" id="mode0">标准模式</span><span class="tx" id="mode1">创造模式</span><svg class="cv" id="chev2" style="left:226px;transform-origin:50% 50%" width="24" height="13" viewBox="0 0 24 13"><path d="M2 2L12 11L22 2" fill="none" stroke="#8a898e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div id="edges" style="left:60px;top:930px;transform-style:preserve-3d"></div>
+ <div id="composer">
+  <div class="abs" id="plate"></div>
+  <div class="abs" id="inner" style="inset:0">
+   <div class="abs" id="ph">描述你想要构建的内容, / 调用指令, @ 文件或对话</div>
+   <div class="abs" id="typed"></div><div class="abs" id="caret"></div>
+   <div class="abs" id="plus"><svg width="82" height="82" viewBox="0 0 82 82"><path d="M41 26V56M26 41H56" stroke="#f2f2f4" stroke-width="3.6" stroke-linecap="round"/></svg></div>
+   <svg class="abs" id="shield" width="34" height="38" viewBox="0 0 18 20" fill="none" stroke="#cccdd0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1.4L16.6 4V9.4C16.6 13.8 13.6 16.8 9 18.7C4.4 16.8 1.4 13.8 1.4 9.4V4Z"/><path d="M9 5.7V10.8M9 14V14.05" stroke-width="1.8"/></svg>
+   <div class="abs" id="perm">完全权限<svg class="abs" style="left:138px;top:26px" width="22" height="12" viewBox="0 0 24 13"><path d="M2 2L12 11L22 2" fill="none" stroke="#77767b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+   <div class="abs" id="btn"><div class="abs" id="btnbg"></div>
+     <svg class="abs" id="chev" style="right:16px;top:27px;transform-origin:50% 50%" width="22" height="12" viewBox="0 0 24 13"><path d="M2 2L12 11L22 2" fill="none" stroke="#88878c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+     <div class="r" id="lvA" style="right:52px;color:#85868b">High</div><div class="r" id="lvB" style="right:52px;color:#85868b">Max</div>
+     <div class="r" id="nmA"></div><div class="r" id="nmB"></div><div class="r tag" id="tagB" style="width:80px;height:42px;top:12px;font-size:27px;line-height:40px">1214</div></div>
+   <div class="abs" id="send"><svg id="arrow" width="50" height="50" viewBox="0 0 50 50"><path d="M25 42V9M11 22.5L25 8.5L39 22.5" fill="none" stroke="#837f8a" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  </div>
+ </div>
+ <div class="pop" id="pMain" style="left:246px;top:832px;width:650px;height:297px"></div>
+ <div class="pop" id="pList" style="left:246px;top:530px;width:650px;height:599px"></div>
+ <div class="pop" id="pLevel" style="left:246px;top:832px;width:650px;height:297px"></div>
+ <div class="pop" id="pTeam" style="left:246px;top:846px;width:650px;height:283px"></div>
+ <div class="pop" id="pMode" style="left:150px;top:918px;width:874px;height:908px"></div>
+ <div id="cursor"><svg width="70" height="92" viewBox="0 0 34 44.7"><path d="M10 1.6C11.9 1.6 13.3 3 13.3 4.9V17.2C13.9 16.3 14.9 15.8 16 15.8C17.7 15.8 19 16.9 19.3 18.4C19.9 17.8 20.7 17.4 21.6 17.4C23.3 17.4 24.6 18.5 24.9 20C25.4 19.5 26.2 19.2 27 19.2C28.9 19.2 30.2 20.6 30.2 22.5V30.6C30.2 37.4 25.6 42 18.9 42C13.9 42 10.7 40 8 36.1L1.7 27.1C.6 25.5 1 23.6 2.4 22.6C3.8 21.6 5.6 21.9 6.7 23.2V4.9C6.7 3 8.1 1.6 10 1.6Z" fill="#fff" stroke="#17161a" stroke-width="1.5" stroke-linejoin="round"/><path d="M13.3 17V23M19.3 18.6V23.6M24.9 20.2V24.6" stroke="#17161a" stroke-width="1.15" stroke-linecap="round" opacity=".55"/></svg></div>
+</div></div>
+<div id="chat"><div id="bubble"><div id="bubbg"></div><div id="bubtx" style="position:relative"></div></div><div id="who">DeepSeek</div><div id="ans"></div></div>
+<canvas id="front" width="2160" height="3840"></canvas>
+</body></html>

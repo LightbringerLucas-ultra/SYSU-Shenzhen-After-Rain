@@ -1,0 +1,193 @@
+{
+ "about": "One clock for picture and sound. Times under b are beats; second = t0 + beat*len. The hit lands three beats before the first note of the film music.",
+ "list_hover": "rows of the model list under the pointer at each tick (0 = top row), and the note of every row; five ticks: on down to the last row, then back up to the first",
+ "hover": [
+  2,
+  3,
+  2,
+  1,
+  0
+ ],
+ "hover_notes": [
+  81,
+  76,
+  73,
+  69
+ ],
+ "fps": 48,
+ "beat": 0.5625,
+ "t0": 0.003,
+ "start": 516,
+ "music_first_onset_after_start": 1.622,
+ "b": {
+  "leap": -0.42,
+  "land": 0.95,
+  "chars": [
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.375
+  ],
+  "open": 1.5,
+  "chips": [
+   1.75,
+   1.875
+  ],
+  "pill": 1.625,
+  "click_model": 2.25,
+  "click_row1": 2.75,
+  "ticks": [
+   3.0,
+   3.25,
+   3.75,
+   4.0,
+   4.25
+  ],
+  "pick": 4.75,
+  "lock": 5.0,
+  "main2": 5.125,
+  "row2": 5.5,
+  "click_row2": 5.75,
+  "high": 6.0,
+  "maxhover": 6.25,
+  "click_max": 6.5,
+  "max": 7.0,
+  "main3": 7.375,
+  "row3": 7.625,
+  "click_row3": 7.875,
+  "toggle": 8.5,
+  "team_close": 8.9,
+  "whales": [
+   8.75,
+   9.0,
+   9.25,
+   9.5
+  ],
+  "click_mode": 10.25,
+  "mode_ticks": [
+   10.5,
+   10.75,
+   11.0,
+   11.25,
+   11.5
+  ],
+  "click_create": 11.75,
+  "type0": 12.25,
+  "slot": 0.125,
+  "typing": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1.5,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2.5,
+    5
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    3.5,
+    7
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    4.5,
+    9
+   ],
+   [
+    5.5,
+    10
+   ],
+   [
+    6.5,
+    12
+   ],
+   [
+    7.5,
+    13
+   ],
+   [
+    8.5,
+    15
+   ],
+   [
+    9.5,
+    16
+   ],
+   [
+    10.25,
+    17
+   ],
+   [
+    12,
+    18
+   ],
+   [
+    13,
+    20
+   ],
+   [
+    14.5,
+    23
+   ],
+   [
+    16,
+    25
+   ],
+   [
+    17,
+    27
+   ],
+   [
+    18.5,
+    28
+   ]
+  ],
+  "send": 15.25,
+  "draw0": 15.65,
+  "draw1": 18.1,
+  "reply": [
+   16.0,
+   16.25,
+   16.5,
+   16.75
+  ],
+  "heart": 17.25,
+  "pulse": [
+   17.25,
+   17.5,
+   18.0
+  ],
+  "leap2": 18.25,
+  "hit": 19.0
+ },
+ "prompt": [
+  "嗨DeepSeek，我想看雪了。",
+  "带我回深圳校区过个圣诞吧"
+ ],
+ "reply": [
+  "好，",
+  "带你",
+  "回",
+  "中大"
+ ]
+}
